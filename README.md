@@ -1,67 +1,44 @@
-# Tharun Kumar R - C#.NET Core Developer
+# Hi, I'm Tharun Kumar 👋
 
-**Welcome to my GitHub profile!**  
-I'm a dedicated C#.NET Developer with a passion for building efficient and scalable applications. With experience in frontend technologies, PHP, and Python, I strive to deliver modern, robust solutions across various platforms.
+### Software Developer | .NET · Android · Web
 
----
+I build practical software across desktop, mobile, and web platforms. My work spans C#/.NET, Kotlin, JavaScript, PHP, and cloud technologies. I’m especially interested in clean architecture, useful developer tools, and applications that solve everyday problems.
 
-## 🛠️ Skills & Expertise
-
-- **Programming Languages**: C#, PHP, Python, Java, HTML, CSS, JavaScript.
-- **Frameworks & Libraries**: Microsoft .NET Framework, .NET Core, ASP.NET MVC, Entity Framework, Bootstrap, JQuery-Ajax, ReactJs.
-- **Databases**: MySQL, SQL Server.
-- **Tools & Platforms**: CMS (WordPress, Joomla), CRM (Salesforce), Visual Studio, Git, CPanel, Plesk.
-- **Software & Server**: OS & Software troubleshooting, Installation, Windows Server, Linux Server, CPanel, Plesk, and other IT Desk support.
-- **Other**: RESTful APIs, LINQ, LINQ SQL Class, Office Suite.
+📍 Bangalore, India · 🔗 [LinkedIn](https://www.linkedin.com/in/tharunkumar-tk) · 🌐 [Rajsoft](http://rajsoft.org.in/)
 
 ---
 
-## 🚀 Projects
+## Featured projects
 
-### 🔋 **Battery Life Application**
-- **Description**: A lightweight Windows application that protects your battery by providing voice notifications for low charge and full charge states. This project is open-source and available for fixing or updating with a team.
-- **Technologies**: C#, Windows Forms, Multithreading.
-- [View Project](https://github.com/tharun-kumar-r/Battery-Life)
+### 🔋 [Battery Life](https://github.com/tharun-kumar-r/Battery-Life)
+A lightweight Windows system-tray app that monitors battery events and provides voice and visual alerts for low and near-full charge. Built with **C# and .NET WinForms**, using native Windows power notifications for event-driven monitoring.
 
-### 📦 **Placement Management System**
-- **Description**: A PHP-based application designed for managing placement activities efficiently.
-- **Technologies**: PHP, MySQL, HTML, CSS, JS, JQuery, Bootstrap.
-- [View Project](https://github.com/tharun-kumar-r/Placement-Management-System-)
+### 📒 [Ledgerly](https://github.com/tharun-kumar-r/Ledgerly)
+A privacy-focused personal finance and expense ledger for Android, built with **Kotlin and Jetpack Compose**. Users can sync their ledger to their own Google Drive app-data vault, with features including multiple currencies, PIN privacy controls, and spreadsheet exports.
 
-### 📋 **Grievance Portal**
-- **Description**: A portal for managing and resolving grievances, built with PHP for effective issue tracking and management.
-- **Technologies**: PHP, MySQL, HTML, CSS, JS, JQuery, Bootstrap.
-- [View Project](https://github.com/tharun-kumar-r/Grievance-Portal-)
-
-### 📋 **Other Contributions**
-- C#, PHP, Python, Console, Database Applications.
-- [View Repository](https://github.com/tharun-kumar-r?tab=repositories)
-- Some **Private** Repositories are not visible to the public due to restrictions.
+### 🧱 [CleanArchDemo](https://github.com/tharun-kumar-r/CleanArchDemo)
+A **Clean Architecture** sample for ASP.NET Core with API and background-worker hosts. It demonstrates Domain, Application, and Infrastructure layers, CQRS with MediatR, EF Core, and queued background email processing.
 
 ---
 
-## 💼 Other Applications
+## More projects
 
-I have developed various applications including:
-- **Tender Web Application**
-- **Finance Windows Application**
-- **CMS Dynamic Website**
+- [PopupJs](https://github.com/tharun-kumar-r/PopupJs) — a lightweight, standalone JavaScript popup and modal library.
+- [Finance Management Platform](https://github.com/tharun-kumar-r/Finance-Management-Platform-Min-Project) — a C# finance management project.
+- [Placement Management System](https://github.com/tharun-kumar-r/Placemengt-Management-System) — a PHP and MySQL application for placement activities.
+- [Grievance Portal](https://github.com/tharun-kumar-r/Grievance-Portal-complete) — a PHP-based grievance management portal.
 
-For more information about these and other projects.
-
----
-
-## 💻 Open Source Contributions
-
-I believe in the power of open-source and actively contribute to projects that benefit the developer community. Check out my repositories to see how I’m contributing to the world of software development.
+[Explore all my repositories →](https://github.com/tharun-kumar-r?tab=repositories)
 
 ---
 
-## 🌐 Connect with Me
+## Technologies
 
-- [LinkedIn](https://www.linkedin.com/in/tharunkumar-tk)
-- [My Freelancing Website](http://rajsoft.org.in/)
+- **Languages:** C#, Kotlin, JavaScript, PHP, Python
+- **Frameworks:** .NET / ASP.NET Core, Jetpack Compose, React, Angular
+- **Cloud & tools:** Azure, Docker, Kubernetes, Apache Kafka, Git
+- **Data:** SQL Server, MySQL
 
 ---
 
-Thank you for visiting my GitHub profile! Feel free to explore my projects and reach out if you’d like to collaborate on something exciting.
+Thanks for stopping by! Feel free to explore my projects or connect with me on [LinkedIn](https://www.linkedin.com/in/tharunkumar-tk).
