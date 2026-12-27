@@ -1,10 +1,10 @@
 # Hi, I'm Tharun Kumar 👋
 
-### Software Developer | .NET · Android · Web
+### Full-Stack Software Engineer | .NET, Node JS, PHP, Python, React · Software Architecture · UI/UX Design  
 
 I build practical software across desktop, mobile, and web platforms. My work spans C#/.NET, Kotlin, JavaScript, PHP, and cloud technologies. I’m especially interested in clean architecture, useful developer tools, and applications that solve everyday problems.
 
-📍 Bangalore, India · 🔗 [LinkedIn](https://www.linkedin.com/in/tharunkumar-tk) · 🌐 [Rajsoft](http://rajsoft.org.in/)
+📍 Bangalore, India · 🔗 [LinkedIn](https://www.linkedin.com/in/tharunkumar-tk) 
 
 ---
 
