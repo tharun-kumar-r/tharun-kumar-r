@@ -16,6 +16,9 @@ A lightweight Windows system-tray app that monitors battery events and provides 
 ### 📒 [Ledgerly](https://github.com/tharun-kumar-r/Ledgerly)
 A privacy-focused personal finance and expense ledger for Android, built with **Kotlin and Jetpack Compose**. Users can sync their ledger to their own Google Drive app-data vault, with features including multiple currencies, PIN privacy controls, and spreadsheet exports.
 
+### 🔳 [ScanRig](https://github.com/tharun-kumar-r/ScanRig)
+A virtual QR/barcode scanner simulator for desktop, built with **Electron**. Emulates hardware scanner input, automatically sending scanned QR/barcode data to applications and filling focused workflows without requiring manual cursor positioning or keyboard interaction.
+
 ### 🧱 [CleanArchDemo](https://github.com/tharun-kumar-r/CleanArchDemo)
 A **Clean Architecture** sample for ASP.NET Core with API and background-worker hosts. It demonstrates Domain, Application, and Infrastructure layers, CQRS with MediatR, EF Core, and queued background email processing.
 
